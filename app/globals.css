@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-caramel: var(--caramel);
+  --color-caramel-strong: var(--caramel-strong);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+}
+
+:root {
+  color-scheme: light;
+  --background: #faf6f0;
+  --foreground: #2c1e16;
+  --card: #fffdf9;
+  --card-foreground: #2c1e16;
+  --popover: #fffdf9;
+  --popover-foreground: #2c1e16;
+  --primary: #2c1e16;
+  --primary-foreground: #faf6f0;
+  --secondary: #efe6da;
+  --secondary-foreground: #2c1e16;
+  --muted: #efe6da;
+  --muted-foreground: #6b5a4e;
+  --accent: #c87d55;
+  --accent-foreground: #2c1e16;
+  --caramel: #c87d55;
+  --caramel-strong: #9c5631;
+  --sage: #8fa384;
+  --sage-soft: #e4eadd;
+  --destructive: #b3261e;
+  --border: #e5d9ca;
+  --input: #dccdbb;
+  --ring: #c87d55;
+  --radius: 0.875rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+  }
+}
