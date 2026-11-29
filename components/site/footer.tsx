@@ -4,8 +4,8 @@ import { business, navLinks } from '@/lib/site-data'
 
 const academicInfo = [
   { label: 'Alumno', value: 'Dante Martínez Ruiz' },
-  { label: 'Materia', value: '[NOMBRE DE TU MATERIA]' },
-  { label: 'Profesor', value: '[NOMBRE DEL PROFESOR]' },
+  { label: 'Materia', value: 'Desarrollo de aplicaciones web en la nube y móviles' },
+  { label: 'Profesor', value: 'Zeus Emanuel Gutiérrez Cobián' },
   { label: 'Calendario', value: '2026-B' },
 ]
 

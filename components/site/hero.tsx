@@ -56,8 +56,8 @@ export function Hero() {
           <div className="absolute -top-6 -right-6 hidden size-40 rounded-full bg-sage-soft md:block" aria-hidden="true" />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-xl md:aspect-square">
             <Image
-              src="/images/hero-brunch.png"
-              alt="Mesa de brunch con latte, chilaquiles y croissant en Kremakilla"
+              src="/images/kremakilla-real.jpg"
+              alt="Fachada de Kremakilla con puertas verde azulado, mesas de terraza bajo sombrillas y una motoneta color crema"
               fill
               priority
               sizes="(min-width: 768px) 50vw, 100vw"
